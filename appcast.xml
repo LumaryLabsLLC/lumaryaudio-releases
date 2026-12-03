@@ -3,19 +3,19 @@
   <channel>
     <title>Lumary Audio</title>
     <item>
-      <title>Version 1.5.1</title>
-      <sparkle:version>1.5.1</sparkle:version>
-      <sparkle:shortVersionString>1.5.1</sparkle:shortVersionString>
+      <title>Version 1.5.2</title>
+      <sparkle:version>1.5.2</sparkle:version>
+      <sparkle:shortVersionString>1.5.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <pubDate>Thu, 29 Oct 2026 13:20:30 -0500</pubDate>
-      <description sparkle:format="plain-text"><![CDATA[Lumary Audio 1.5.1
+      <pubDate>Thu, 03 Dec 2026 15:48:06 -0600</pubDate>
+      <description sparkle:format="plain-text"><![CDATA[Lumary Audio 1.5.2
 
-A small fix for Monitor.
+A small fix.
 
-• When you first turn MONITOR on, macOS asks to let Lumary Audio record system audio. That request now describes Monitor as it is: with MONITOR on, the sound of your other apps runs through your headphone or speaker correction. Nothing is recorded.
+• Close the window, then click Lumary Audio in the Dock: the device comes back on its own. The Settings window no longer opens with it.
 
 Requires macOS 26 or later.]]></description>
-      <enclosure url="https://github.com/LumaryLabsLLC/lumaryaudio-releases/releases/download/v1.5.1/LumaryAudio-1.5.1.dmg" sparkle:edSignature="RBI6k4gtaDHBYetd/55iQA2mC1xlQexLkmRdrsP94hMV1AwyC6g9c6gdTWJHkyJWvCCx9IWIhqhdEeqWVM1VDg==" length="8500411" type="application/octet-stream" />
+      <enclosure url="https://github.com/LumaryLabsLLC/lumaryaudio-releases/releases/download/v1.5.2/LumaryAudio-1.5.2.dmg" sparkle:edSignature="lNnkrFDTvyTxWZ0I6ZppmgKxCzNnME608BO6s3CT/2RbsLXHlHawFQ8+l6hU7pxG2vRlumpO6YAWPnOyQk9hDQ==" length="8509709" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
