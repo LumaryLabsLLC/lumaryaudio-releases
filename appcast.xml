@@ -3,19 +3,25 @@
   <channel>
     <title>Lumary Audio</title>
     <item>
-      <title>Version 1.5.2</title>
-      <sparkle:version>1.5.2</sparkle:version>
-      <sparkle:shortVersionString>1.5.2</sparkle:shortVersionString>
+      <title>Version 1.5.3</title>
+      <sparkle:version>1.5.3</sparkle:version>
+      <sparkle:shortVersionString>1.5.3</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <pubDate>Thu, 03 Dec 2026 15:48:06 -0600</pubDate>
-      <description sparkle:format="plain-text"><![CDATA[Lumary Audio 1.5.2
+      <pubDate>Wed, 23 Dec 2026 11:05:33 -0600</pubDate>
+      <description sparkle:format="plain-text"><![CDATA[Lumary Audio 1.5.3
 
-A small fix.
+Full-level recordings from mixers and audio interfaces.
 
-• Close the window, then click Lumary Audio in the Dock: the device comes back on its own. The Settings window no longer opens with it.
+• A mic on a RØDECaster, or any device with more than two inputs, no longer comes out far too quiet. Lumary was averaging every input, silent ones included; it now starts on Input 1. On a RØDECaster in multitrack mode, that's the main mix.
+
+• IN CH is on the Recorder too, right under INPUT.
+
+• Each input device remembers its own IN CH.
+
+• If your mic is on another input of your interface, set IN CH to it once: Lumary now listens to one input instead of all of them. All Inputs Mixed is still in the list. If you had turned LEVEL up to make up for the quiet, turn it back down.
 
 Requires macOS 26 or later.]]></description>
-      <enclosure url="https://github.com/LumaryLabsLLC/lumaryaudio-releases/releases/download/v1.5.2/LumaryAudio-1.5.2.dmg" sparkle:edSignature="lNnkrFDTvyTxWZ0I6ZppmgKxCzNnME608BO6s3CT/2RbsLXHlHawFQ8+l6hU7pxG2vRlumpO6YAWPnOyQk9hDQ==" length="8509709" type="application/octet-stream" />
+      <enclosure url="https://github.com/LumaryLabsLLC/lumaryaudio-releases/releases/download/v1.5.3/LumaryAudio-1.5.3.dmg" sparkle:edSignature="y0H0PMEuNyABkx//NXGbs+kxfxMsyFyTmd6sGkXUu2o+oJlqF1vPdeSFk7cF1xHZhu9/0JrN7j18NQijuFUDBA==" length="8549452" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
